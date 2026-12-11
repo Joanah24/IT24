@@ -33,7 +33,12 @@
             addTaskItem(taskText);
         }
 
+        function addTaskItem(taskText) {
+            const li = document.createElement('li');
+            li.textContent = taskText;
 
+            document.getElementById('taskList').appendChild(li);
+        }
 
     </script>
 </body>
