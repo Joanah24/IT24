@@ -65,6 +65,12 @@ satellite.addTo(map);
 L.control.layers({ "OpenStreetMap": osm, "Satellite": satellite }).addTo(map);
 
 let marker;
+// Map Click
+
+map.on('click', e => {
+    getWeatherByCoordinates(e.latlng.lat, e.latlng.lng);
+});
+
 // Manual City Search
 
 async function getWeather() {
